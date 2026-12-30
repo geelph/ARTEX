@@ -39,3 +39,5 @@ jobs:
         with:
           branch: main
           github_token: ${{ secrets.GITHUB_TOKEN }}
+          tags: false
+          force: false
